@@ -1,0 +1,9 @@
+# 실습 중 생성되는 빌드 산출물 (소스와 README만 버전 관리한다)
+*.o
+*.s
+__pycache__/
+*.pyc
+
+# Lab 4 실행 파일 (Windows 호스트에서는 .exe가 붙는다)
+**/lab4-cpi-clock/dependency_chain
+*.exe
