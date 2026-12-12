@@ -17,14 +17,14 @@ practice/
 - 폴더 이름은 영어 kebab-case, 번호는 두 자리로 쓴다.
 - 차시 README는 항상 **학습 목표 → 시간표 → 실습 → 검증 → 다음 차시 연결** 순서로 구성한다.
 - 모든 측정 실습은 **결과를 보기 전에 예측을 먼저 기록**한다. 예측과 측정의 차이가 학습 내용이다.
-- 기본 작업 프로파일은 Foundation Lab이다(CLAUDE.md P01). 성능 측정 실습은 Experiment 프로파일의 기록 항목(V04)을 따른다.
+- 기본 작업 프로파일은 Foundation Lab이다. 성능 측정 실습은 Experiment 프로파일의 기록 항목(V04)을 따른다.
 
 ## 장 구성
 
 | 장 | 폴더 | 주제 |
 | --- | --- | --- |
 | 1 | [`01-computing-foundations`](01-computing-foundations/) | 될 것과 안 될 것을 가른다 (Computing Foundations) |
-| 2 | `02-embedded-hardware-control` | 가설에 전원을 꽂는다 (Embedded Systems & Hardware Control) |
+| 2 | [`02-embedded-hardware-control`](02-embedded-hardware-control/) | 가설에 전원을 꽂는다 (Embedded Systems & Hardware Control) |
 | 3 | `03-on-device-ai-engineering` | 모델보다 중요한 건 우위다 (On-Device AI Engineering) |
 | 4 | `04-edge-perception-robotics` | 인지가 아니라 판단을 설계한다 (Edge Perception & Robotics) |
 | 5 | `05-realtime-services-cloud` | 데모를 넘어, 운영에서 살아남아라 (Real-Time Services & Cloud Integration) |
